@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Hobby: El Ajedrez</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Encabezado -->
+    <header>
+        <h1>Mi Hobby: El Ajedrez</h1>
+        <nav>
+            <ul>
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#comentarios">Comentarios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección de introducción -->
+    <section id="introduccion">
+        <h2>Introducción</h2>
+        <p>
+            El ajedrez es un juego milenario que combina estrategia, concentración y creatividad.
+            Más que un pasatiempo, es un deporte mental que fomenta el pensamiento crítico y la
+            toma de decisiones. Practicar ajedrez no solo entretiene, sino que desarrolla habilidades
+            útiles como la planificación, la memoria y la paciencia.
+        </p>
+    </section>
+
+    <!-- Galería de imágenes -->
+    <section id="galeria">
+        <h2>Galería</h2>
+        <div class="galeria-container">
+            <img src="images/checkmate-2147538_1280.jpg" alt="Tablero de ajedrez">
+            <img src="images/chess-140340_1280.jpg" alt="Piezas de ajedrez">
+            <img src="images/chess-2727443_1280.jpg" alt="Partida en curso">
+            <img src="images/chess-5516446_1280.jpg" alt="Partida en curso">
+            <img src="images/chess-7335030_1280.jpg" alt="Partida en curso">
+            <img src="images/chess-8729265_1280.png" alt="Partida en curso">
+            <!-- <img src="images/chess-9536049_1280.jpg" alt="Partida en curso"> -->
+        </div>
+
+        <div id="modal" class="modal">
+            <span id="modal-close">&times;</span>
+            <img id="modal-img">
+        </div>
+    </section>
+
+    <!-- Formulario de comentarios -->
+    <section id="comentarios">
+        <h2>Deja tu comentario</h2>
+        <form id="comentariosForm">
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+            <textarea id="comentario" placeholder="Escribe tu comentario..." required></textarea>
+            <button type="submit">Enviar</button>
+            <p id="errorMsg" style="color: red;"></p>
+        </form>
+
+        <div id="comentariosLista"></div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Desarrollado por Milton Estheiler Torres Murillo - Proyecto de Desarrollo Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
