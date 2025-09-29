@@ -1,12 +1,12 @@
 [
   {
-    "nombre": "Hola",
-    "comentario": "AAA",
-    "fecha": "2025-09-29T02:55:24.060Z"
-  },
-  {
     "nombre": "Como estas?",
     "comentario": "Screvr",
     "fecha": "2025-09-29T02:55:33.898Z"
+  },
+  {
+    "nombre": "Laura Gómez",
+    "comentario": "Me encanta cómo el ajedrez desarrolla la concentración y la paciencia. Esta página es un excelente espacio para compartir esa pasión.",
+    "fecha": "2025-09-29T04:13:18.919Z"
   }
 ]
